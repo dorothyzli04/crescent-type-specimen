@@ -107,8 +107,8 @@ body{
     position: absolute;
     width: auto;
     height: 23vh;
-    left: 2236px;
-    top: 39px;
+    left: 293.8vh;
+    top: 5.1vh;
     z-index: 4;
     cursor: pointer;
 }
@@ -198,8 +198,8 @@ body{
     text-shadow: -5px 3px 0px #231f20;
 
     position: absolute;
-    left: 3460px;
-    top: 180px;
+    left: 453.7vh;
+    top: 22.8vh;
     width: 600px;
 
     display: flex;
@@ -250,8 +250,8 @@ body{
     position: absolute;
     width: auto;
     height: 27vh;
-    left: 4850px;
-    top: 400px;
+    left: 640vh;
+    top: 52vh;
 }
 
 .diner {
