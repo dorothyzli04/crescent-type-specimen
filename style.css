@@ -1,0 +1,323 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+
+    font-family: "Crescent";
+    src: url("CRESCENTVF.ttf") format("truetype");
+
+}
+
+body{
+
+    font-family: Crescent;
+    font-size: 30px;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #f06a5f, #f4af8a);
+}
+
+.scroll-container {
+    
+    /* vw means viewport width so 100vw = 100% of the visible browser width, making window as wide as the browser screen */
+    /* vh mean viewport height so 100vh = 100% of the visible browser height, making all my assets fill the screen vertically */
+    /* overflow-x: auto allows horizontal scrolling if my assets exceeds the viewport width */
+    /* overflow-y: hidden prevents verticall scrolling */
+    width: 100vw; 
+    height: 100vh;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.roadview {
+    width: 3000px;
+    height: 100vh;
+    position: relative;
+}
+
+.background {
+    position: absolute;
+    width: auto;
+    height: 100vh;
+    
+}
+
+.this-way-sign {
+    position: absolute;
+    width: auto;
+    height: 100vh;
+
+}
+
+.tree-one {
+    position: absolute;
+    width: auto;
+    height: 100vh;
+}
+
+.cloud-one {
+    position: absolute;
+    height: 12vh;
+    left: 406px;
+    top: 50px;
+    animation: cloud-oneDrift 60s ease-in-out infinite alternate;
+}
+
+@keyframes cloud-oneDrift {
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(-500px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.cloud-two {
+    position: absolute;
+    height: 14vh;
+    left: 560px;
+    top: 100px;
+    animation: cloud-twoDrift 90s ease-in-out infinite alternate;
+}
+
+@keyframes cloud-twoDrift {
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(-200px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.description-sign {
+    position: absolute;
+    width: auto;
+    height: 100vh; 
+}
+
+.ufo {
+    position: absolute;
+    width: auto;
+    height: 23vh;
+    left: 2236px;
+    top: 39px;
+    z-index: 4;
+    cursor: pointer;
+}
+
+.ufo-light {
+    position: absolute;
+    width: auto;
+    height: 100vh;
+    opacity: 1;
+    z-index: 5;
+    pointer-events: none;
+    animation: ufo-lightFlash 0.8s ease-in-out infinite alternate;
+}
+
+.cow {
+    position: absolute;
+    width: auto;
+    height: 100vh;
+    z-index: 6;
+    pointer-events: none;
+}
+
+@keyframes ufo-lightFlash {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+/* ~ selects the element that comes after the ufo, doesn't have to be right after */
+.ufo:hover ~ .cow {
+    animation: cowFloat 5s ease-in-out infinite;
+}
+
+@keyframes cowFloat {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-200px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.cloud-three {
+    position: absolute;
+    height: 16vh;
+    left: 2586px;
+    top: 170px;
+    animation: cloud-threeDrift 120s ease-in-out infinite alternate;
+}
+
+@keyframes cloud-threeDrift {
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(-500px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.menu-billboard {
+    position: absolute;
+    width: auto;
+    height: 100vh;
+}
+
+.menu-sign {
+    position: absolute;
+    width: auto;
+    height: 100vh;
+}
+
+.alphabet {
+
+    font-size: 55px;
+    color: #f4e2e1;
+    -webkit-text-stroke: 1px #231f20;
+    text-shadow: -5px 3px 0px #231f20;
+
+    position: absolute;
+    left: 3460px;
+    top: 180px;
+    width: 600px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.cloud-four {
+    position: absolute;
+    height: 13vh;
+    left: 3850px;
+    top: 90px;
+    animation: cloud-fourDrift 60s ease-in-out infinite alternate;
+}
+
+@keyframes cloud-fourDrift {
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(500px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.tree-two {
+    position: absolute;
+    width: auto;
+    height: 100vh;
+}
+
+.tester-sign {
+    position: absolute;
+    width: auto;
+    height: 100vh;
+}
+
+.rainbow {
+    position: absolute;
+    width: auto;
+    height: 100vh;
+}
+
+.go-button {
+    position: absolute;
+    width: auto;
+    height: 27vh;
+    left: 4850px;
+    top: 400px;
+}
+
+.diner {
+    position: absolute;
+    width: auto;
+    height: 100vh;
+}
+
+.cloud-five {
+    position: absolute;
+    height: 15vh;
+    left: 5750px;
+    top: 100px;
+    animation: cloud-fiveDrift 90s ease-in-out infinite alternate;
+}
+
+@keyframes cloud-fiveDrift {
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(-300px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.tree-three {
+    position: absolute;
+    width: auto;
+    height: 100vh;
+}
+
+.tree-four {
+    position: absolute;
+    width: auto;
+    height: 100vh;
+}
+
+.cloud-six {
+    position: absolute;
+    height: 9vh;
+    left: 6336px;
+    top: 39px;
+    animation: cloud-sixDrift 60s ease-in-out infinite alternate;
+}
+
+@keyframes cloud-sixDrift {
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(80px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.car {
+
+    /* pointer-events: none tells the browser to let the mouse interactions pass through the car to the ufo that is underneath */
+    position: fixed;
+    width: auto;
+    height: 100vh;
+    z-index:10;
+    pointer-events: none;
+}
